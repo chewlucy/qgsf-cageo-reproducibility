@@ -1,0 +1,13 @@
+file,method,n_steps,n_dim,mean_rmse,max_rmse,final_rmse
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx_clean.xlsx,LPF,101,40,0.32664508794539865,5.908906090048166,0.15163054309746127
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx_clean.xlsx,QSPF,101,40,0.4801804050577202,0.6377569063568511,0.47492888737648803
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx_outlier.xlsx,Est_LPF,101,40,4.587475440705014,8.46808398812082,5.175572942607844
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx_outlier.xlsx,Est_QSPF,101,40,1.1331705976756339,1.891454097058651,1.4877740607151193
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx3_clean.xlsx,LPF,101,40,2.819359380695118,6.9518413588358765,5.660625798854691
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx3_clean.xlsx,QSPF,101,40,0.6804505321232985,0.8109020790531654,0.6588939172717858
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx3_outlier.xlsx,LPF,101,40,3.921846611384342,8.173531664697633,4.539130399639423
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx3_outlier.xlsx,QSPF,101,40,0.6875167674343173,0.8458795673577177,0.649609517741214
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/lenkf_hx_clean.xlsx,LEnKF,101,40,0.34377855599760904,5.356855969633694,0.09892736168481701
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/lenkf_hx_outlier.xlsx,LEnKF,101,40,0.6395380196931337,5.397041357939956,0.5397126397923011
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/lenkf_hx3_clean.xlsx,LEnKF_Estimation,101,40,1.7948463543711595,8.5913489934878,0.00023790045982695582
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/lenkf_hx3_outlier.xlsx,LEnKF_Estimation,101,40,9.913816087321463,39.240313248454015,4.664677512375066

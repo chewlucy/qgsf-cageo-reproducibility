@@ -1,0 +1,3 @@
+file,method,n_steps,n_dim,mean_rmse,max_rmse,final_rmse
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx3_outlier.xlsx,LPF,101,40,3.921846611384342,8.173531664697633,4.539130399639423
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/qsf_lpf_hx3_outlier.xlsx,QSPF,101,40,0.6875167674343173,0.8458795673577177,0.649609517741214

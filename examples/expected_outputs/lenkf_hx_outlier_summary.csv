@@ -1,0 +1,2 @@
+file,method,n_steps,n_dim,mean_rmse,max_rmse,final_rmse
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/lenkf_hx_outlier.xlsx,LEnKF,101,40,0.6395380196931337,5.397041357939956,0.5397126397923011

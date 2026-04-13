@@ -1,0 +1,2 @@
+file,method,n_steps,n_dim,mean_rmse,max_rmse,final_rmse
+/mnt/data/qgsf_cageo_public_repo_ready/examples/paper_outputs/lenkf_hx3_clean.xlsx,LEnKF_Estimation,101,40,1.7948463543711595,8.5913489934878,0.00023790045982695582

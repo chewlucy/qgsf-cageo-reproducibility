@@ -1,0 +1,9 @@
+Computer Code Availability
+==========================
+
+The public repository prepared for this manuscript should be hosted as a public,
+anonymous-download GitHub or Bitbucket repository. The repository must keep the
+individual source files in `cases/`, the quick test in `scripts/quick_test.py`,
+this README, and the open-source `LICENSE` file.
+
+Suggested repository name: `qgsf-cageo-reproducibility`.
